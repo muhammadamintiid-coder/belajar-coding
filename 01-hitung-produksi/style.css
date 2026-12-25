@@ -1,0 +1,100 @@
+/* CSS mengatur penampilan: warna, ukuran, jarak, dan bentuk. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+
+  /* EKSPERIMEN 4:
+     Hapus baris background ini. Latar belakang akan menjadi putih polos. */
+  background: linear-gradient(160deg, #fff7e6, #ffe1a8);
+  color: #2b2118;
+}
+
+.kartu {
+  width: 100%;
+  max-width: 420px;
+  padding: 28px 22px;
+  text-align: center;
+  background: white;
+
+  /* EKSPERIMEN 5:
+     Hapus border-radius ini. Sudut kartu menjadi kotak tajam. */
+  border-radius: 24px;
+
+  box-shadow: 0 18px 45px rgba(120, 72, 0, 0.18);
+}
+
+.label {
+  margin: 0;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #d97706;
+}
+
+h1 {
+  margin: 8px 0;
+}
+
+.penjelasan {
+  color: #6b5d4f;
+}
+
+.angka {
+  margin: 24px 0 4px;
+
+  /* EKSPERIMEN 6:
+     Ubah 76px menjadi 32px. Angka produksi menjadi jauh lebih kecil. */
+  font-size: 76px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.rel-bar {
+  height: 14px;
+  margin: 20px 0;
+  overflow: hidden;
+  background: #f3e3c3;
+  border-radius: 999px;
+}
+
+#bar {
+  width: 0%;
+  height: 100%;
+  background: #f59e0b;
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+.tombol-tombol {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 15px 10px;
+  border: 0;
+  border-radius: 14px;
+  background: #f59e0b;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.sekunder {
+  background: #eee5d8;
+  color: #5c4a36;
+}

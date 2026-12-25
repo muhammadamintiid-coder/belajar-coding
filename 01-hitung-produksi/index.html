@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Coding: Hitung Produksi</title>
+
+  <!-- EKSPERIMEN 1:
+       Coba hapus baris <link> di bawah ini, simpan, lalu jalankan lagi.
+       Aplikasi tetap ada, tetapi tampilannya jadi polos karena CSS tidak terhubung. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="kartu">
+    <p class="label">LAB CODING PERTAMA</p>
+    <h1>Hitung Produksi</h1>
+    <p class="penjelasan">Tekan tombol setiap satu loyang selesai dibuat.</p>
+
+    <div id="jumlah" class="angka">0</div>
+    <p id="status">Target hari ini: 40 loyang</p>
+
+    <div class="rel-bar">
+      <div id="bar"></div>
+    </div>
+
+    <!-- EKSPERIMEN 2:
+         Coba hapus tombol Reset di bawah ini.
+         Tombolnya hilang dari layar, tetapi tombol Tambah tetap bekerja. -->
+    <div class="tombol-tombol">
+      <button id="tambah">+1 Loyang</button>
+      <button id="reset" class="sekunder">Reset</button>
+    </div>
+  </main>
+
+  <!-- EKSPERIMEN 3:
+       Coba hapus baris <script> di bawah ini.
+       Tampilannya tetap bagus, tetapi tombol tidak akan bekerja karena JavaScript tidak terhubung. -->
+  <script src="script.js"></script>
+</body>
+</html>
